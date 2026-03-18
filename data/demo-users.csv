@@ -1,0 +1,11 @@
+UserId,Email,FullName,Status,IsSystemAdmin,Roles,PersonaDescription
+user-admin,admin@demo.example.com,System Admin,Active,true,"anonymous,authenticated,admin",System administrator
+user-001,sarah.mitchell@example.com,Sarah Mitchell,Active,false,"anonymous,authenticated",Standard user in good standing
+user-002,james.chen@example.com,James Chen,Active,false,"anonymous,authenticated",User with overdue items
+user-003,margaret.obrien@example.com,Margaret O'Brien,Active,false,"anonymous,authenticated",Pensioner with concession
+user-004,rachel.thompson@example.com,Rachel Thompson,Active,false,"anonymous,authenticated",Multiple accounts/properties
+user-005,tom.harrison@example.com,Tom Harrison,Active,false,"anonymous,authenticated,manager",Property manager (3 properties)
+user-006,lisa.wong@acmecorp.example.com,Lisa Wong,Active,false,"anonymous,authenticated,business-owner",Business owner (full access)
+user-007,david.park@acmecorp.example.com,David Park,Active,false,"anonymous,authenticated,business-admin",Business admin
+user-008,emma.scott@acmecorp.example.com,Emma Scott,Active,false,"anonymous,authenticated,billing",Billing manager (limited access)
+user-suspended,suspended.user@example.com,Suspended User,Suspended,false,"anonymous,authenticated",Suspended account (cannot login)
